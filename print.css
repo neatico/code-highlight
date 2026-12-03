@@ -1,0 +1,7 @@
+pre :is(.hljs-keyword,.hljs-selector-tag,.hljs-meta,.hljs-doctag) { color: #733981; }
+pre :is(.hljs-title,.hljs-section,.hljs-name,.hljs-selector-class) { color: #164c8b; }
+pre :is(.hljs-type,.hljs-built_in,.hljs-attribute,.hljs-attr,.hljs-symbol) { color: #125e69; }
+pre :is(.hljs-string,.hljs-regexp,.hljs-addition,.hljs-template-tag) { color: #21623d; }
+pre :is(.hljs-number,.hljs-literal,.hljs-variable,.hljs-deletion,.hljs-bullet) { color: #924114; }
+pre :is(.hljs-comment,.hljs-quote) { color: #54626c; font-style: italic; }
+pre :is(.hljs-operator,.hljs-punctuation) { color: #495973; }

@@ -103,3 +103,14 @@ The `@neatico/*` packages are the framework-independent pieces extracted from th
 ## License
 
 MIT — built on [highlight.js](https://highlightjs.org/) (BSD-3-Clause). See [LICENSE](./LICENSE).
+
+## PDF and print
+
+Import the print entry point for documents on a light surface. It accepts explicit Highlight.js language names and aliases. For unlabelled or unfamiliar languages it marks strings, numbers, operators and punctuation. Whitespace and long code blocks are preserved.
+
+```js
+const { highlightPrintCodeHTML } = require('@neatico/code-highlight/print');
+const tokens = highlightPrintCodeHTML('const count = 12;', 'ts');
+```
+
+Place the fragment inside a `<pre><code>` element, include `@neatico/code-highlight/print.css` in the print stylesheet and select an embedded monospace font for the code block.

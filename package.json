@@ -1,6 +1,6 @@
 {
   "name": "@neatico/code-highlight",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Deterministic syntax highlighting helpers for Neatico visual and code blocks.",
   "type": "commonjs",
   "main": "index.js",
@@ -9,11 +9,19 @@
     ".": {
       "types": "./index.d.ts",
       "default": "./index.js"
-    }
+    },
+    "./print": {
+      "types": "./print.d.ts",
+      "default": "./print.js"
+    },
+    "./print.css": "./print.css"
   },
   "files": [
     "index.js",
     "index.d.ts",
+    "print.js",
+    "print.d.ts",
+    "print.css",
     "LICENSE",
     "README.md"
   ],

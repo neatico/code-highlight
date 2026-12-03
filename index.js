@@ -1,4 +1,4 @@
-const hljs = require('highlight.js/lib/core');
+const hljs = require('highlight.js/lib/core').newInstance();
 hljs.registerLanguage('javascript', require('highlight.js/lib/languages/javascript'));
 hljs.registerLanguage('typescript', require('highlight.js/lib/languages/typescript'));
 hljs.registerLanguage('json', require('highlight.js/lib/languages/json'));
